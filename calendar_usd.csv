@@ -1,0 +1,4 @@
+event,datetime,forecast,actual,impact
+NFP,2025-02-07T13:30:00Z,185K,210K,High
+CPI YoY,2025-02-12T13:30:00Z,2.9,3.1,High
+...
